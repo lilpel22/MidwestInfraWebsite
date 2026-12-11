@@ -59,6 +59,8 @@ export async function loadArticles() {
       date: (data.date || '').slice(0, 10),
       title: data.title || 'Untitled',
       category: data.category || 'Uncategorized',
+      excerpt: data.excerpt || '',
+      image: data.card_image || data.hero || '',
     })
   }
 
